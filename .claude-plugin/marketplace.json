@@ -1,0 +1,14 @@
+{
+  "name": "founders-os-guias",
+  "description": "Guias Masi Negócios (em teste): as skills feitas a partir dos e-books da Biblioteca, separadas do Founders OS para teste",
+  "owner": {
+    "name": "Masi Negócios"
+  },
+  "plugins": [
+    {
+      "name": "founders-os-guias",
+      "source": "./plugins/founders-os-guias",
+      "description": "As skills dos e-books da Biblioteca Masi Negócios, em teste antes de entrar no Founders OS"
+    }
+  ]
+}
