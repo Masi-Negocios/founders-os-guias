@@ -27,6 +27,13 @@ O roteiro está em [TESTE.md](TESTE.md): o que olhar em cada skill, o que anotar
 
 Os dois pacotes podem ficar instalados ao mesmo tempo. Algumas skills daqui apontam para uma skill do Founders OS quando o assunto sai do guia (por exemplo, "use o Diretor Financeiro"). Essa indicação só funciona para quem também tem o Founders OS instalado.
 
+## Como a atualização chega
+
+O pacote fica copiado no computador de quem instalou: o Claude não busca as skills no GitHub a cada uso. Versão nova chega assim:
+
+- **Sozinha**, quando o auto-update do marketplace está ligado. Para quem adicionou pelo app do Claude ele já vem ligado. Para quem adicionou pelo terminal vem desligado: no Claude Code, `/plugin` › **Marketplaces** › `founders-os-guias` › ligar o auto-update.
+- **Na mão**, no Claude Code: `claude plugin update founders-os-guias@founders-os-guias`.
+
 ## Publicar versão nova
 
 Altere `version` em `plugins/founders-os-guias/.claude-plugin/plugin.json` a cada release. Sem mudar a versão, quem já instalou não recebe a mudança. Depois de mexer no catálogo, rode `python3 scripts/gerar.py` (gera a skill `testar-guias` e o `TESTE.md`).
